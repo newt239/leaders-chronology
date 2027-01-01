@@ -1,6 +1,6 @@
 {
   "meta": {
-    "as_of": "2026-09-28",
+    "as_of": "2027-01-01",
     "period_start": "1945-09-02",
     "office_basis": {
       "source": "外務省「各国の元首名等一覧表」",
@@ -3857,6 +3857,19 @@
                 "ja": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AC%E3%82%A4%E3%83%BB%E3%83%99%E3%83%AD%E3%82%A6%E3%82%BD%E3%83%95"
               },
               "wikidata": "Q4082839"
+            },
+            {
+              "name_ja": "ミハイル・ミシュスチン",
+              "name_en": "Mikhail Mishustin",
+              "start": "2024-05-07",
+              "end": "2024-05-10",
+              "acting": true,
+              "note": null,
+              "wikipedia": {
+                "en": "https://en.wikipedia.org/wiki/Mikhail_Mishustin",
+                "ja": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%8F%E3%82%A4%E3%83%AB%E3%83%BB%E3%83%9F%E3%82%B7%E3%83%A5%E3%82%B9%E3%83%81%E3%83%B3"
+              },
+              "wikidata": "Q4298520"
             }
           ]
         }
